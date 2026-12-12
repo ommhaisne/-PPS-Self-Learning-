@@ -9,8 +9,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **College:** D. Y. Patil College of Engineering and Technology (DYPCET)
 - **Branch / Department:** CSE / First Year (Division A)
 - **Academic Year:** 2026-2027
-- **GitHub:** https://github.com/YOUR-USERNAME/PPS-Self-Learning
-
+- **GitHub:**https://github.com/ommhaisne/-PPS-Self-Learning-
 ## 📁 Repository Structure
 - `assignment1_a.c` - Syntax error fix (missing `;` and `&`)
 - `assignment1_b.c` - Logical error fix (`=` vs `==`)
